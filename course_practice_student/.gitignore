@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+.ultralytics/
+raw/
+prepared/
+runs/
+*.pt
+*.safetensors
